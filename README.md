@@ -1,4 +1,3 @@
-
 A decentralized escrow system built on the Stacks blockchain that securely holds rental security deposits until lease agreements conclude. This contract provides transparent and automated deposit management between landlords and tenants.
 
 ## Overview
